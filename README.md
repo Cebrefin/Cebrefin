@@ -1,21 +1,16 @@
 <div align="center">
 
-# Hola, soy Cebrefin 👋
+# Hola, soy Cebrefin 
 
-**Estudiante de 2.º de Ciberseguridad.** Aprendo construyendo: criptografía aplicada, desarrollo seguro y redes.
+**Estudiante de Ingeniería en Ciberseguridad.**
 
 </div>
 
 ---
 
-### 🔭 En qué ando
 
-- 🔐 **Criptografía aplicada**: cómo se guardan bien las contraseñas y por qué casi todo el mundo lo hace mal.
-- 🛡️ **Desarrollo seguro**: modelo de amenazas antes del código, tests antes que la implementación y auditorías de lo que hago.
-- 🌐 **Redes**: prácticas con Cisco Packet Tracer.
-- 🤖 **Programar con IA**: uso Claude Code como «arquitecto» que reparte el trabajo entre subagentes. Yo decido, reviso y pruebo.
 
-### 🛠️ Herramientas
+###  Herramientas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
@@ -29,7 +24,7 @@
 
 ---
 
-### 🗝️ Proyecto destacado: Llavero
+###  Proyecto destacado: Llavero
 
 <img align="right" src="assets/llavero-icono.png" width="72" alt="Icono de Llavero">
 
